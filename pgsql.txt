@@ -1,0 +1,5 @@
+restaurant-order-page/
+│
+├── index.html
+├── style.css
+└── README.md
